@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kebijakan Privasi Bedah Kasus Tech mengenai data login, informasi akun kreator, masa berlaku token, dan pencabutan akses.">
+  <title>Kebijakan Privasi — Bedah Kasus Tech</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#konten">Langsung ke konten</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Bedah Kasus Tech</a>
+      <nav class="site-nav" aria-label="Navigasi utama">
+        <a href="index.html">Beranda</a>
+        <a href="terms.html">Ketentuan</a>
+        <a href="privacy.html" aria-current="page">Privasi</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="konten" class="container">
+    <header class="legal-header">
+      <p class="eyebrow">Informasi data</p>
+      <h1>Kebijakan Privasi</h1>
+      <p class="lead">Kebijakan ini menjelaskan data yang digunakan oleh layanan pengunggahan Bedah Kasus Tech.</p>
+      <p class="effective-date"><strong>Tanggal berlaku:</strong> <time datetime="2026-12-22">22 Desember 2026</time></p>
+    </header>
+
+    <article class="legal-document">
+      <section class="legal-section" aria-labelledby="data-disimpan">
+        <h2 id="data-disimpan">1. Data yang disimpan</h2>
+        <p>Aplikasi hanya menyimpan data berikut:</p>
+        <div class="data-groups">
+          <section class="data-group" aria-labelledby="data-login">
+            <h3 id="data-login">Dari login TikTok</h3>
+            <ul>
+              <li><code>access token</code></li>
+              <li><code>refresh token</code></li>
+              <li><code>open_id</code></li>
+              <li><code>scope</code> dengan izin <code>video.publish</code></li>
+            </ul>
+          </section>
+          <section class="data-group" aria-labelledby="data-kreator">
+            <h3 id="data-kreator">Info akun kreator yang dibaca saat upload</h3>
+            <ul>
+              <li><code>username</code></li>
+              <li><code>nickname</code></li>
+              <li>pilihan privasi</li>
+            </ul>
+          </section>
+        </div>
+        <p>Data tersebut disimpan di GitHub Secrets dan di satu file lokal milik pemilik proyek.</p>
+      </section>
+
+      <section class="legal-section" aria-labelledby="penggunaan-data">
+        <h2 id="penggunaan-data">2. Penggunaan dan pembagian data</h2>
+        <p>Data tidak dijual, tidak dibagikan kepada pihak lain, dan tidak digunakan untuk iklan. Tidak ada data penonton yang dikumpulkan.</p>
+        <p>Situs ini tidak menggunakan JavaScript, aset eksternal, maupun pelacakan.</p>
+      </section>
+
+      <section class="legal-section" aria-labelledby="masa-token">
+        <h2 id="masa-token">3. Masa berlaku token</h2>
+        <ul class="token-list">
+          <li><strong>2 jam</strong> untuk <code>access token</code></li>
+          <li><strong>180 hari</strong> untuk <code>refresh token</code></li>
+        </ul>
+      </section>
+
+      <section class="legal-section" aria-labelledby="cabut-akses">
+        <h2 id="cabut-akses">4. Mencabut akses dan menghapus token</h2>
+        <p>Pengguna dapat mencabut izin aplikasi melalui pengaturan TikTok:</p>
+        <p class="settings-path" lang="en">Settings and privacy &gt; Security &gt; Manage app permissions / Apps and services</p>
+        <p>Pemilik proyek juga menghapus token dari GitHub Secrets.</p>
+      </section>
+
+      <section class="legal-section" aria-labelledby="kontak">
+        <h2 id="kontak">5. Kontak</h2>
+        <p>Pertanyaan mengenai privasi dapat disampaikan melalui halaman Issues repositori ini.</p>
+      </section>
+    </article>
+
+    <section class="english-summary" lang="en" aria-labelledby="english-summary">
+      <h2 id="english-summary">English summary</h2>
+      <p>The app stores only TikTok authorization data and creator details read during upload, in GitHub Secrets and one local file owned by the project owner. The data is not sold, shared with others, or used for advertising, and no viewer data is collected. Access tokens last 2 hours; refresh tokens last 180 days. Access can be revoked in TikTok’s app-permission settings, and the project owner also removes tokens from GitHub Secrets.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Bedah Kasus Tech</p>
+      <p><a href="index.html">Kembali ke beranda</a></p>
+    </div>
+  </footer>
+</body>
+</html>
